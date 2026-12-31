@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>屏幕翻译下载</title>
+<meta name="description" content="屏幕翻译是一款 Windows 离线翻译软件：把透明框对准屏幕上的文字，译文直接显示在下方或原位。免费下载。">
+<style>
+:root{color-scheme:light;--ink:#162b4d;--soft:#475f84;--blue:#3264e8;--deep:#0c2f86;--pale:#edf2fc;--line:#c5d3ee}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.7 "Segoe UI","PingFang SC","Microsoft YaHei UI","Microsoft YaHei",sans-serif;overflow-x:clip}
+img,video{display:block;width:100%;height:auto;border-radius:14px}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0}
+h1{font-size:clamp(38px,5vw,56px);line-height:1.12;font-weight:700}
+h1 span{display:inline-block}
+h2{font-size:clamp(27px,3vw,36px);line-height:1.25;font-weight:700}
+h3{font-size:20px;line-height:1.4}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid #ffb020;outline-offset:3px;border-radius:6px}
+.band{padding-block:clamp(44px,6vw,84px);padding-inline:max(5vw,18px)}
+.in{max-width:1200px;margin-inline:auto}
+.top{background:linear-gradient(160deg,#1746c4,var(--deep));color:#fff}
+nav{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;padding-block:14px}
+nav b{margin-right:auto;font-size:18px}
+nav a{color:#fff;text-decoration:none;padding:10px 0}
+nav a:hover{text-decoration:underline}
+.top.band{padding-top:0}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,4vw,56px);align-items:center;padding-top:clamp(24px,4vw,56px)}
+.hero p{margin-top:18px;font-size:18px;color:#dfe8ff}
+.hero img{box-shadow:0 24px 60px #04123a88}
+.get{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:10px 26px;border-radius:12px;background:#fff;color:var(--deep);font-weight:700;font-size:18px;text-decoration:none}
+.btn:hover{background:#dfe8ff}
+.btn.alt{background:none;color:#fff;box-shadow:inset 0 0 0 2px #ffffff88}
+.btn.alt:hover{background:#ffffff1f}
+.btn.off{background:#ffffff2e;color:#fff}
+.hero .meta{font-size:15px;margin-top:16px}
+.head{max-width:38em}
+.head p{margin-top:12px;color:var(--soft)}
+.feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,36px);margin-top:36px}
+.feat h3{margin-top:16px}
+.feat p{color:var(--soft);margin-top:4px}
+.pale{background:var(--pale)}
+.pale video{margin-top:32px;background:#0c1c3c}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px)}
+ol{padding-left:1.4em;margin-top:20px}
+li{padding-left:6px;margin-top:12px}
+dl{margin-top:20px;border-top:1px solid var(--line)}
+dl div{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+dt{color:var(--soft)}
+code{font:14px/1.6 Consolas,monospace;overflow-wrap:anywhere}
+button{font:inherit;font-size:15px;min-height:44px;padding:6px 16px;margin-top:6px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);cursor:pointer}
+button:hover{background:var(--pale)}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;padding:16px 0;font-weight:600;font-size:18px}
+details p{padding-bottom:18px;color:var(--soft);max-width:44em}
+.qa{margin-top:20px;border-top:1px solid var(--line)}
+footer{background:#0b1f4d;color:#d5e0f8;font-size:15px}
+footer h2{font-size:22px;color:#fff}
+footer p{margin-top:12px;max-width:52em}
+footer a{color:#a9c4ff}
+@media(max-width:820px){.hero,.two{grid-template-columns:minmax(0,1fr)}.feat{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){nav b{flex-basis:100%}.btn{flex:1 1 100%;justify-content:center}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top band">
+  <div class="in">
+    <nav aria-label="页面导航"><b>屏幕翻译</b><a href="#video">演示</a><a href="#install">安装</a><a href="#faq">常见问题</a></nav>
+    <div class="hero">
+      <div>
+        <h1><span>框住屏幕上的字，</span><span>直接看译文</span></h1>
+        <p>把透明框对准网页、图片或软件里的外文，译文就显示在下方，也可以盖在原文上。翻译在你自己的电脑上完成，不用联网，也不用申请 API。</p>
+        <div class="get" id="get"><span class="btn off">下载地址准备中</span></div>
+        <p class="meta">免费 · 版本 1.1.0 · 安装包 769 MB · Windows 10（2004 及以上）/ 11，64 位</p>
+      </div>
+      <img src="img/hero.jpg" width="1600" height="900" alt="屏幕翻译的窗口：上方透明框里是两句英文，下方显示中文译文">
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="band">
+  <div class="in">
+    <div class="head"><h2>翻页以后，译文自己更新</h2><p>窗口停在原处，框里的文字变了就重新识别、重新翻译。需要慢慢看时，点“暂停”保留当前译文。</p></div>
+    <div class="feat">
+      <figure><img src="img/overlay.jpg" width="1440" height="810" loading="lazy" alt="原位覆盖模式：中文译文直接显示在英文原文的位置"><h3>原位覆盖</h3><p>译文放在原文的位置上，看图和看软件界面时更顺手。</p></figure>
+      <figure><img src="img/themes.jpg" width="1440" height="810" loading="lazy" alt="主题菜单，列出六套配色，窗口正在预览奶油拿铁"><h3>六套配色</h3><p>鼠标停在主题上就能预览，下次打开沿用上次的选择。</p></figure>
+      <figure><img src="img/memo.jpg" width="1440" height="810" loading="lazy" alt="备忘录里保存了两句译文和一条出行提醒"><h3>内置备忘录</h3><p>译文一键追加进去，停下输入就自动保存在本机。</p></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band pale" id="video">
+  <div class="in">
+    <div class="head"><h2>一分半钟看完怎么用</h2></div>
+    <video controls preload="none" playsinline poster="img/poster.jpg" width="1280" height="720" src="demo.mp4"></video>
+  </div>
+</section>
+
+<section class="band" id="install">
+  <div class="in two">
+    <div>
+      <h2>安装和第一次使用</h2>
+      <ol>
+        <li>下载安装包并运行。装好后约占 1 GB 空间，不需要管理员权限。</li>
+        <li>打开软件，关掉弹出的交流群卡片。</li>
+        <li>按住底栏空白处移动窗口，让透明区域盖住要翻译的文字。</li>
+        <li>选好原文和译文语言。第一次翻译要加载模型，请稍等片刻。</li>
+      </ol>
+    </div>
+    <div>
+      <h2>核对安装包</h2>
+      <dl>
+        <div><dt>文件名</dt><dd style="overflow-wrap:anywhere">ScreenTranslator-1.1.0-Windows-x64-Setup.exe</dd></div>
+        <div><dt>大小</dt><dd>768,507,801 字节</dd></div>
+        <div><dt>SHA256</dt><dd><code id="sha">089FA827A8493CD6370997E60B146B1672A1E983296C411249C384B02BEF0116</code><br><button type="button" id="copy">复制 SHA256</button></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="band pale" id="faq">
+  <div class="in">
+    <h2>常见问题</h2>
+    <div class="qa">
+      <details open><summary>Windows 提示“已保护你的电脑”怎么办？</summary><p>安装包目前没有数字签名，所以 Windows 可能会拦一下。请只从本页下载，并先核对上面的 SHA256。核对一致、你也信任这个软件，再点“更多信息”里的“仍要运行”。对不上就不要安装。</p></details>
+      <details><summary>能翻译哪些语言？</summary><p>可选简体中文、繁體中文、英语、日语、韩语、法语、德语、西班牙语、俄语、葡萄牙语、意大利语和阿拉伯语。识别原文用的是 Windows 自带的文字识别，对应语言要先在系统里装好。</p></details>
+      <details><summary>提示缺少文字识别组件，或识别不出来？</summary><p>打开“设置 → 时间和语言 → 语言和区域”，添加原文的语言，并在“语言选项”里安装光学字符识别组件，然后重新打开软件。下载这个组件可能需要联网。</p></details>
+      <details><summary>我的文字会上传吗？</summary><p>不会。识别和翻译都在本机进行。备忘录和设置保存在 %LOCALAPPDATA%\ScreenTranslator，卸载软件时会保留。</p></details>
+      <details><summary>可以用在商业用途上吗？</summary><p>不可以。软件内置的 NLLB-200 翻译模型只允许非商业使用。</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="in">
+    <h2>作者和许可</h2>
+    <p>作者：欧马斯顿 · 开发技术交流群：1038954811</p>
+    <p>本软件免费提供，仅限非商业用途。内置 Meta AI 的 <a href="https://huggingface.co/facebook/nllb-200-distilled-600M">NLLB-200 distilled 600M</a> 模型（已转换为 CTranslate2 INT8 权重），许可为 <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>。</p>
+    <p>英译中使用 OPUS-MT 模型，作者 Jörg Tiedemann、Santhosh Thottingal，原模型许可为 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。其他组件的许可文本在安装目录的“许可”和“离线引擎”文件夹里。</p>
+  </div>
+</footer>
+
+<script src="downloads.js"></script>
+<script>
+{
+  const list = (window.DOWNLOADS || []).filter(d => /^https?:\/\//.test(d.url));
+  if (list.length) {
+    const box = document.getElementById('get');
+    box.textContent = '';
+    list.forEach((d, i) => {
+      const a = document.createElement('a');
+      a.className = i ? 'btn alt' : 'btn';
+      a.href = d.url;
+      a.textContent = d.name + (d.note ? '（' + d.note + '）' : '');
+      box.append(a);
+    });
+  }
+  const btn = document.getElementById('copy'), sha = document.getElementById('sha');
+  btn.onclick = async () => {
+    try { await navigator.clipboard.writeText(sha.textContent); btn.textContent = '已复制'; }
+    catch { getSelection().selectAllChildren(sha); btn.textContent = '已选中，请按 Ctrl + C'; }
+    setTimeout(() => btn.textContent = '复制 SHA256', 2000);
+  };
+}
+</script>
+</body>
+</html>
